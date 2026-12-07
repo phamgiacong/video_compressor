@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">Жалғастыру</string>
+    <string name="action_get_started">Бастау</string>
+    <string name="action_change">Өзгерту</string>
+    <string name="action_cancel">Бас тарту</string>
+    <string name="action_exit">Шығу</string>
+    <string name="action_back">Артқа</string>
+    <string name="action_ok">Жарайды</string>
+    <string name="action_close">Жабу</string>
+    <string name="dialog_loading_default">Күте тұрыңыз...</string>
+    <string name="language_title">Тілді таңдаңыз</string>
+    <string name="intro_title">Base Project қолданбасына қош келдіңіз</string>
+    <string name="intro_subtitle">Келесі Android қолданбаңызға дайын таза Compose негізі.</string>
+    <string name="tab_home">Басты бет</string>
+    <string name="tab_settings">Параметрлер</string>
+    <string name="home_welcome_title">Басқару тақтасы</string>
+    <string name="home_welcome_subtitle">Қолданба құрылымы дайын.</string>
+    <string name="settings_theme">Тақырып</string>
+    <string name="settings_language">Тіл</string>
+    <string name="settings_version">Нұсқа</string>
+    <string name="exit_dialog_title">Қолданбадан шығу</string>
+    <string name="exit_dialog_message">Шыққыңыз келетініне сенімдісіз бе?</string>
+</resources>

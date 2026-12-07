@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">जारी रखें</string>
+    <string name="action_get_started">शुरू करें</string>
+    <string name="action_change">बदलें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_exit">बाहर निकलें</string>
+    <string name="action_back">वापस</string>
+    <string name="action_ok">ठीक है</string>
+    <string name="action_close">बंद करें</string>
+    <string name="dialog_loading_default">कृपया प्रतीक्षा करें...</string>
+    <string name="language_title">भाषा चुनें</string>
+    <string name="intro_title">Base Project में आपका स्वागत है</string>
+    <string name="intro_subtitle">आपके अगले Android ऐप के लिए तैयार साफ़ Compose बेस।</string>
+    <string name="tab_home">होम</string>
+    <string name="tab_settings">सेटिंग्स</string>
+    <string name="home_welcome_title">डैशबोर्ड</string>
+    <string name="home_welcome_subtitle">आपके ऐप की संरचना तैयार है।</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_version">संस्करण</string>
+    <string name="exit_dialog_title">ऐप बंद करें</string>
+    <string name="exit_dialog_message">क्या आप वाकई बाहर निकलना चाहते हैं?</string>
+</resources>

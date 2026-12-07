@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">Lanjutkan</string>
+    <string name="action_get_started">Mulai</string>
+    <string name="action_change">Ubah</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_exit">Keluar</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Tutup</string>
+    <string name="dialog_loading_default">Mohon tunggu...</string>
+    <string name="language_title">Pilih Bahasa</string>
+    <string name="intro_title">Selamat datang di Base Project</string>
+    <string name="intro_subtitle">Dasar Compose yang bersih siap untuk aplikasi Android Anda berikutnya.</string>
+    <string name="tab_home">Beranda</string>
+    <string name="tab_settings">Pengaturan</string>
+    <string name="home_welcome_title">Dasbor</string>
+    <string name="home_welcome_subtitle">Struktur aplikasi Anda sudah siap.</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_version">Versi</string>
+    <string name="exit_dialog_title">Keluar dari Aplikasi</string>
+    <string name="exit_dialog_message">Apakah Anda yakin ingin keluar?</string>
+</resources>

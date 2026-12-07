@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">ดำเนินการต่อ</string>
+    <string name="action_get_started">เริ่มต้นใช้งาน</string>
+    <string name="action_change">เปลี่ยน</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="action_exit">ออก</string>
+    <string name="action_back">กลับ</string>
+    <string name="action_ok">ตกลง</string>
+    <string name="action_close">ปิด</string>
+    <string name="dialog_loading_default">กรุณารอสักครู่...</string>
+    <string name="language_title">เลือกภาษา</string>
+    <string name="intro_title">ยินดีต้อนรับสู่ Base Project</string>
+    <string name="intro_subtitle">โครงสร้างพื้นฐาน Compose ที่สะอาดพร้อมสำหรับแอป Android ถัดไปของคุณ</string>
+    <string name="tab_home">หน้าหลัก</string>
+    <string name="tab_settings">การตั้งค่า</string>
+    <string name="home_welcome_title">แดชบอร์ด</string>
+    <string name="home_welcome_subtitle">โครงสร้างแอปของคุณพร้อมใช้งานแล้ว</string>
+    <string name="settings_theme">ธีม</string>
+    <string name="settings_language">ภาษา</string>
+    <string name="settings_version">เวอร์ชัน</string>
+    <string name="exit_dialog_title">ออกจากแอป</string>
+    <string name="exit_dialog_message">คุณแน่ใจหรือไม่ว่าต้องการออก?</string>
+</resources>

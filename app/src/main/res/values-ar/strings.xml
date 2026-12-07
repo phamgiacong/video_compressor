@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_get_started">ابدأ</string>
+    <string name="action_change">تغيير</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_exit">خروج</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_ok">حسناً</string>
+    <string name="action_close">إغلاق</string>
+    <string name="dialog_loading_default">يرجى الانتظار...</string>
+    <string name="language_title">اختر اللغة</string>
+    <string name="intro_title">مرحبًا بك في Base Project</string>
+    <string name="intro_subtitle">قاعدة Compose نظيفة جاهزة لتطبيق Android القادم.</string>
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="home_welcome_title">لوحة التحكم</string>
+    <string name="home_welcome_subtitle">هيكل تطبيقك جاهز.</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_version">الإصدار</string>
+    <string name="exit_dialog_title">الخروج من التطبيق</string>
+    <string name="exit_dialog_message">هل أنت متأكد أنك تريد الخروج؟</string>
+</resources>

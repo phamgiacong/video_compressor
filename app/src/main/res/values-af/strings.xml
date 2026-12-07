@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">Gaan voort</string>
+    <string name="action_get_started">Begin</string>
+    <string name="action_change">Verander</string>
+    <string name="action_cancel">Kanselleer</string>
+    <string name="action_exit">Verlaat</string>
+    <string name="action_back">Terug</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Maak toe</string>
+    <string name="dialog_loading_default">Wag asseblief...</string>
+    <string name="language_title">Kies Taal</string>
+    <string name="intro_title">Welkom by Base Project</string>
+    <string name="intro_subtitle">Skoon Compose-basis gereed vir jou volgende Android-toepassing.</string>
+    <string name="tab_home">Tuis</string>
+    <string name="tab_settings">Instellings</string>
+    <string name="home_welcome_title">Paneelbord</string>
+    <string name="home_welcome_subtitle">Jou toepassingstruktuur is gereed.</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_version">Weergawe</string>
+    <string name="exit_dialog_title">Verlaat Toepassing</string>
+    <string name="exit_dialog_message">Is jy seker jy wil uitgaan?</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">Tiếp tục</string>
+    <string name="action_get_started">Bắt đầu</string>
+    <string name="action_change">Thay đổi</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_exit">Thoát</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Đóng</string>
+    <string name="dialog_loading_default">Vui lòng đợi...</string>
+    <string name="language_title">Chọn ngôn ngữ</string>
+    <string name="intro_title">Chào mừng đến với Base Project</string>
+    <string name="intro_subtitle">Nền tảng Compose gọn gàng sẵn sàng cho ứng dụng Android tiếp theo.</string>
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_settings">Cài đặt</string>
+    <string name="home_welcome_title">Bảng điều khiển</string>
+    <string name="home_welcome_subtitle">Cấu trúc ứng dụng của bạn đã sẵn sàng.</string>
+    <string name="settings_theme">Giao diện</string>
+    <string name="settings_language">Ngôn ngữ</string>
+    <string name="settings_version">Phiên bản</string>
+    <string name="exit_dialog_title">Thoát ứng dụng</string>
+    <string name="exit_dialog_message">Bạn có chắc chắn muốn thoát không?</string>
+</resources>

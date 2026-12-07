@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">Ci gaba</string>
+    <string name="action_get_started">Fara</string>
+    <string name="action_change">Canza</string>
+    <string name="action_cancel">Soke</string>
+    <string name="action_exit">Fita</string>
+    <string name="action_back">Baya</string>
+    <string name="action_ok">To</string>
+    <string name="action_close">Rufe</string>
+    <string name="dialog_loading_default">Da fatan a jira...</string>
+    <string name="language_title">Zaɓi Harshe</string>
+    <string name="intro_title">Barka da zuwa Base Project</string>
+    <string name="intro_subtitle">Tsarin Compose mai tsafta a shirye don sabon app ɗin Android.</string>
+    <string name="tab_home">Gida</string>
+    <string name="tab_settings">Saituna</string>
+    <string name="home_welcome_title">Allon kulawa</string>
+    <string name="home_welcome_subtitle">Tsarin app ɗin ku yana shirye.</string>
+    <string name="settings_theme">Jigo</string>
+    <string name="settings_language">Harshe</string>
+    <string name="settings_version">Sigar</string>
+    <string name="exit_dialog_title">Fita daga App</string>
+    <string name="exit_dialog_message">Shin kun tabbata kuna son fita?</string>
+</resources>

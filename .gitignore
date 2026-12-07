@@ -1,0 +1,23 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Firebase
+app/google-services.json
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Other
+.DS_Store
+captures/

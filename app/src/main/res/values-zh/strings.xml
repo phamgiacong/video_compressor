@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">继续</string>
+    <string name="action_get_started">开始使用</string>
+    <string name="action_change">更改</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_exit">退出</string>
+    <string name="action_back">返回</string>
+    <string name="action_ok">确定</string>
+    <string name="action_close">关闭</string>
+    <string name="dialog_loading_default">请稍候...</string>
+    <string name="language_title">选择语言</string>
+    <string name="intro_title">欢迎使用 Base Project</string>
+    <string name="intro_subtitle">简洁的 Compose 基础架构，为您的下一个 Android 应用做好准备。</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_settings">设置</string>
+    <string name="home_welcome_title">仪表盘</string>
+    <string name="home_welcome_subtitle">您的应用结构已准备就绪。</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_version">版本</string>
+    <string name="exit_dialog_title">退出应用</string>
+    <string name="exit_dialog_message">确定要退出吗？</string>
+</resources>

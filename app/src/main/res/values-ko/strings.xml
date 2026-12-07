@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">계속</string>
+    <string name="action_get_started">시작하기</string>
+    <string name="action_change">변경</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_exit">종료</string>
+    <string name="action_back">뒤로</string>
+    <string name="action_ok">확인</string>
+    <string name="action_close">닫기</string>
+    <string name="dialog_loading_default">잠시만 기다려 주세요...</string>
+    <string name="language_title">언어 선택</string>
+    <string name="intro_title">Base Project에 오신 것을 환영합니다</string>
+    <string name="intro_subtitle">다음 Android 앱을 위한 깔끔한 Compose 기반 구조입니다.</string>
+    <string name="tab_home">홈</string>
+    <string name="tab_settings">설정</string>
+    <string name="home_welcome_title">대시보드</string>
+    <string name="home_welcome_subtitle">앱 구조가 준비되었습니다.</string>
+    <string name="settings_theme">테마</string>
+    <string name="settings_language">언어</string>
+    <string name="settings_version">버전</string>
+    <string name="exit_dialog_title">앱 종료</string>
+    <string name="exit_dialog_message">정말 종료하시겠습니까?</string>
+</resources>

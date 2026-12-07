@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+
+    <!-- Actions -->
+    <string name="action_continue">Continue</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_change">Change</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_exit">Exit</string>
+    <string name="action_back">Back</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Close</string>
+
+    <!-- Popups -->
+    <string name="dialog_loading_default">Please wait...</string>
+
+    <!-- Language -->
+    <string name="language_title">Choose Language</string>
+
+    <!-- Intro -->
+    <string name="intro_title">Welcome to Base Project</string>
+    <string name="intro_subtitle">Clean Compose base ready for your next Android app.</string>
+
+    <!-- Home & Tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_settings">Settings</string>
+    <string name="home_welcome_title">Dashboard</string>
+    <string name="home_welcome_subtitle">Your app structure is ready.</string>
+
+    <!-- Settings -->
+    <string name="settings_theme">Theme</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_version">Version</string>
+
+    <!-- Exit Dialog -->
+    <string name="exit_dialog_title">Exit App</string>
+    <string name="exit_dialog_message">Are you sure you want to exit?</string>
+</resources>

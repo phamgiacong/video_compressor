@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Base Project</string>
+    <string name="action_continue">Continuar</string>
+    <string name="action_get_started">Comenzar</string>
+    <string name="action_change">Cambiar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_exit">Salir</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_ok">Aceptar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="dialog_loading_default">Por favor, espera...</string>
+    <string name="language_title">Elegir idioma</string>
+    <string name="intro_title">Bienvenido a Base Project</string>
+    <string name="intro_subtitle">Base limpia en Compose lista para tu próxima app Android.</string>
+    <string name="tab_home">Inicio</string>
+    <string name="tab_settings">Ajustes</string>
+    <string name="home_welcome_title">Panel</string>
+    <string name="home_welcome_subtitle">La estructura de tu aplicación está lista.</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_version">Versión</string>
+    <string name="exit_dialog_title">Salir de la app</string>
+    <string name="exit_dialog_message">¿Seguro que quieres salir?</string>
+</resources>
